@@ -1,4 +1,4 @@
-#### Unit Testing
+### Unit Testing
 **Preload**
 * Preload script configuration files; preload script (ipc, preload.ts)
 
@@ -11,5 +11,5 @@
 **UI**
 * Snapshot testing with ChromeDriver (Jest or Playwright?)
 
-#### Integration Testing
+### Integration Testing
 _TBD_
