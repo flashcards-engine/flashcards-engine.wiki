@@ -1,3 +1,6 @@
+Will need to perform test driven development, which is a best practice of CI.
+Speed is an important concern in CI, so it's crucial that the test suite is performant or able to be run in parallel.
+
 ### Unit Testing
 **Preload (preload)**
 * Preload script configuration files; preload script (ipc, preload.ts)
